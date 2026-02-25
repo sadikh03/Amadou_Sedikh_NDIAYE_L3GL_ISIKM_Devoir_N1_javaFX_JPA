@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sn.sadikh.gestion_panier.HelloController">
+    <top>
+        <Pane prefHeight="64.0" prefWidth="600.0" style="-fx-background-color: black;" BorderPane.alignment="CENTER">
+            <children>
+                <MenuBar layoutX="229.0" layoutY="19.0">
+                    <menus>
+                        <Menu mnemonicParsing="false" text="Gestion des produits">
+                            <items>
+                                <MenuItem mnemonicParsing="false" text="Acceuil" />
+                            </items>
+                            <items>
+                                <MenuItem onAction="#afficherFormProduit"  mnemonicParsing="false" text="Produit" />
+                            </items>
+                            <items>
+                                <MenuItem onAction="#afficherFormPanier"  mnemonicParsing="false" text="Panier" />
+                            </items>
+                            <items>
+                                <MenuItem onAction="#afficherFormLignePanier"  mnemonicParsing="false" text="Ligne Panier" />
+                            </items>
+                        </Menu>
+                    </menus>
+                </MenuBar>
+            </children>
+        </Pane>
+    </top>
+    <center>
+        <StackPane fx:id="stackPane" />
+    </center>
+</BorderPane>

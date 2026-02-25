@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sn.sadikh.gestion_panier.controller.LignePanierController">
+    <Pane prefHeight="474.0" prefWidth="299.0" style="-fx-background-color: black;">
+        <children>
+            <Label layoutX="23.0" layoutY="65.0" text="Produit" textFill="WHITE">
+                <font><Font size="16.0" /></font>
+            </Label>
+            <ComboBox fx:id="cbProduit" layoutX="105.0" layoutY="61.0" prefHeight="33.0" prefWidth="170.0" />
+
+            <Label layoutX="23.0" layoutY="134.0" text="Panier" textFill="WHITE">
+                <font><Font size="16.0" /></font>
+            </Label>
+            <ComboBox fx:id="cbPanier" layoutX="105.0" layoutY="132.0" prefHeight="33.0" prefWidth="170.0" />
+
+            <Label layoutX="23.0" layoutY="214.0" text="Quantite" textFill="WHITE">
+                <font><Font size="16.0" /></font>
+            </Label>
+            <TextField fx:id="txtQuantite" layoutX="105.0" layoutY="212.0" prefHeight="33.0" prefWidth="170.0" />
+
+            <Button fx:id="btnEnregistrer" layoutX="41.0" layoutY="346.0" mnemonicParsing="false" onAction="#enregistrer" text="Enregistrer" />
+            <Button layoutX="170.0" layoutY="346.0" mnemonicParsing="false" onAction="#annuler" text="Annuler" />
+         <Button onAction="#modifier" layoutX="41.0" layoutY="404.0" mnemonicParsing="false" text="Modifier" />
+         <Button onAction="#supprimer" layoutX="164.0" layoutY="404.0" mnemonicParsing="false" text="Supprimer" />
+        </children>
+    </Pane>
+
+    <TableView fx:id="table" layoutX="299.0" prefHeight="472.0" prefWidth="431.0">
+        <columns>
+            <TableColumn fx:id="colId" prefWidth="45.0" text="Id" />
+            <TableColumn fx:id="colProduit" prefWidth="110.0" text="Produit" />
+            <TableColumn fx:id="colPanier" prefWidth="110.0" text="Panier" />
+            <TableColumn fx:id="colQuantite" prefWidth="85.0" text="Quantite" />
+        </columns>
+    </TableView>
+</AnchorPane>
